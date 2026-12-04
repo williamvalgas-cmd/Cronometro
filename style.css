@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Lexend, sans-serif;
+    border: none;
+}
+
+body{
+    background-color: #2A1E4D;
+    display: flex;
+    align-items: center;        /*vertical*/
+    height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    /*horizontal*/
+    align-items: center;        /*vertical*/
+    position: relative;
+    margin: auto;   
+    width: 330px;
+    height: 30em;
+    background: linear-gradient(6deg,rgba(90, 59, 140, 0.4) 0%, rgba(187, 124, 199, 0.5) 65%);
+    border: 3px solid rgba(201, 194, 227, 0.3);
+    border-radius: 32px;
+    box-shadow: 0 0 30px 20px rgba(201, 194, 227, 0.3);
+    /* box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); */
+    backdrop-filter: blur(3px);
+    
+}
+
+.buttons {
+    display: inline-block;
+    margin-top: 124px;
+    backdrop-filter: none;
+}
+
+#startButton{
+    margin-right: 10px;
+}
+
+h1{
+    backdrop-filter: none;
+    margin-bottom: 78px;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 16px;
+    /* color:#C9C2E3; */
+    letter-spacing: 0.1rem;
+}
+
+.timer {
+    display: inline-flex;
+    justify-content: center;    /*horizontal*/
+    font-size: 4rem;
+    font-variant-numeric: tabular-nums;
+    background-color:rgba(201, 194, 227, 0.3);
+    border-radius: 20px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 0 10px 2px rgba(201, 194, 227, 0.2);
+    margin-left: 3px;
+    margin-right: 3px;
+
+}
+
+button{
+    backdrop-filter: none;
+    outline: none;
+    background-color: rgba(201, 194, 227, 0.26);
+    border: 1px solid #C9C2E3;
+    border-radius: 32px;
+    width: 120px;
+    height: 40px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    /* padding: 10px 24px */
+}
+
+.topButton{
+    display: inline;
+    margin-top: 30px 10px 0 0;
+}
+
+.bottomButton{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+
+    width: 100px;
+    margin: 38px auto auto;
+    text-align: center;
+    background-color: rgba(244, 63, 94, 0.6);
+    border: 1px solid #FF4500;
+}
+
+button:hover{
+    background-color: #C9C2E3;
+}
+button:active{
+    /* Move o botão 4px para baixo */
+    transform: translateY(4px);
+    /* Reduz a sombra para simular que o botão encostou na superfície */
+    box-shadow: 0 0 0 #1d4ed8;
+}
+
+.bottomButton:hover{    
+    background-color: #F43F5E;
+}
+
+.iconsButton{
+    height: calc(100% - 60%);
+}
