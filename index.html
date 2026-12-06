@@ -6,13 +6,13 @@
     <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
     <title>Cronômetro</title>
 </head>
 <body>
     
     <main>
-        <h1>cronômetro</h1>
+        <h1>Cronômetro</h1>
         <div class="timer">
             <div class="time" id="minutes">00</div>
             <div class="separator">:</div>
@@ -23,9 +23,10 @@
 
         <div class="buttons">
             <div>
-                <button class="topButton" onclick="start()" id="startButton"><img src="./assets/startButton.svg" class="iconsButton"> Start</button>
-                <button class="topButton" onclick="stop()" id="stopButton"><img src="./assets/pauseButton.svg" class="iconsButton"> Pause</button>
-                <button class="bottomButton" onclick="reset()" id="resetButton">Reset <img src="./assets/resetButton.svg" class="iconsButton"></button>
+                <button class="topButton" id="startButton">Start<img src="./assets/startButton.svg" class="iconsButton"></button>
+                <button class="topButton" id="resumeButton">Resume<img src="./assets/resumeButton.svg" class="iconsButton"></button>
+                <button class="topButton" id="pauseButton">Pause<img src="./assets/pauseButton.svg" class="iconsButton"></button>
+                <button class="bottomButton" id="resetButton">Reset<img src="./assets/resetButton.svg" class="iconsButton"></button>
             </div>
         </div>
     </main>

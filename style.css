@@ -2,8 +2,8 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box; 
-    font-family: Lexend, sans-serif;
     border: none;
+    font-family: "Orbitron", sans-serif;
 }
 
 body{
@@ -11,6 +11,7 @@ body{
     display: flex;
     align-items: center;        /*vertical*/
     height: 100vh;
+    /* font-family: "Lexend", sans-serif; */
 }
 
 main {
@@ -37,13 +38,18 @@ main {
     backdrop-filter: none;
 }
 
-#startButton{
+#startButton, #resumeButton{
     margin-right: 10px;
+}
+
+#resumeButton {
+    display: none;
 }
 
 h1{
     backdrop-filter: none;
-    margin-bottom: 78px;
+    margin-top: 36px;
+    margin-bottom: 80px;
     font-size: 38px;
     font-weight: 500;
     line-height: 16px;
@@ -54,7 +60,8 @@ h1{
 .timer {
     display: inline-flex;
     justify-content: center;    /*horizontal*/
-    font-size: 4rem;
+    font-size: 3.2rem;
+    font-family: "Orbitron", sans-serif;
     font-variant-numeric: tabular-nums;
     background-color:rgba(201, 194, 227, 0.3);
     border-radius: 20px;
@@ -63,30 +70,39 @@ h1{
     box-shadow: 0 0 10px 2px rgba(201, 194, 227, 0.2);
     margin-left: 3px;
     margin-right: 3px;
-
+    flex: 0 0 2ch;
+    font-variant-numeric: tabular-nums;
 }
 
-button{
+#milliseconds {
+    flex-basis: 3ch;
+}
+
+button {
     backdrop-filter: none;
     outline: none;
     background-color: rgba(201, 194, 227, 0.26);
     border: 1px solid #C9C2E3;
     border-radius: 32px;
-    width: 120px;
-    height: 40px;
+    width: 115px;
+    height: 45px;
     cursor: pointer;
-    font-weight: 500;
-    font-size: 14px;
+    font-weight: 540;
+    font-size: 18px;
     line-height: 18px;
+    text-align: center;
     /* padding: 10px 24px */
 }
 
-.topButton{
-    display: inline;
+.topButton {
+    display: inline-flex;
     margin-top: 30px 10px 0 0;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
 }
 
-.bottomButton{
+.bottomButton {
     display: flex;
     flex-direction: column;
     justify-content: center; 
@@ -113,6 +129,6 @@ button:active{
     background-color: #F43F5E;
 }
 
-.iconsButton{
-    height: calc(100% - 60%);
+.iconsButton {
+    height: 23px;
 }
