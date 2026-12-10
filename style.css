@@ -133,6 +133,10 @@ button:active{
     height: 23px;
 }
 
+#iconResume {
+    height: 21px;
+}
+
 @media (max-width: 600px) {
     body {
         height: auto;
@@ -168,17 +172,13 @@ button:active{
     .bottomButton {
         margin-top: 28px;
     }
+
+    #iconResume {
+        height: 21px;
+    }
 }
 
 @media (max-width: 360px) {
-    /* body {
-        padding: 16px 12px;
-    }
-
-    main {
-        padding: 24px 12px;
-    } */
-
     .timer {
         font-size: clamp(22px, 7.5vw, 27px);
         width: 100%;
@@ -193,5 +193,9 @@ button:active{
 
     .bottomButton {
         width: min(100px, 100%);
+    }
+
+    #iconResume {
+        height: 21px;
     }
 }
