@@ -133,10 +133,6 @@ button:active{
     height: 23px;
 }
 
-#iconResume {
-    height: 21px;
-}
-
 @media (max-width: 600px) {
     body {
         height: auto;
@@ -172,10 +168,6 @@ button:active{
     .bottomButton {
         margin-top: 28px;
     }
-
-    #iconResume {
-        height: 21px;
-    }
 }
 
 @media (max-width: 360px) {
@@ -193,9 +185,5 @@ button:active{
 
     .bottomButton {
         width: min(100px, 100%);
-    }
-
-    #iconResume {
-        height: 21px;
     }
 }
