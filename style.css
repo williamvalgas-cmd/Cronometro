@@ -145,22 +145,24 @@ button:active{
         width: min(100%, 380px);
         height: auto;
         min-height: 30em;
-        padding: 28px 18px;
     }
 
     h1 {
         margin-top: 18px;
         margin-bottom: clamp(42px, 12vw, 64px);
-        font-size: clamp(28px, 7vw, 34px);
+        font-size: clamp(30px, 10vw, 36px);
         line-height: 1.2;
     }
 
     .timer {
-        font-size: clamp(25px, 8vw, 38px);
+        font-size: clamp(25px, 12vw, 38px);
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
     }
 
     .buttons {
-        margin-top: clamp(56px, 15vw, 88px);
+        margin-top: clamp(96px, 35vw, 124px);
     }
 
     .bottomButton {
@@ -169,16 +171,19 @@ button:active{
 }
 
 @media (max-width: 360px) {
-    body {
+    /* body {
         padding: 16px 12px;
     }
 
     main {
         padding: 24px 12px;
-    }
+    } */
 
     .timer {
         font-size: clamp(22px, 7.5vw, 27px);
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
     }
 
     button {
