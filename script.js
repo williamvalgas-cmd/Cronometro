@@ -28,7 +28,7 @@ function startTime(){
 
     interval = setInterval(() => {
         if (!paused) {
-            milliseconds += 5;
+            milliseconds += 10;
 
             if (milliseconds === 1000) {
                 seconds++;
@@ -44,7 +44,7 @@ function startTime(){
             secondsEl.textContent = formatTime(seconds);
             millisecondsEl.textContent = formatMilliseconds(milliseconds);
         }
-    }, 7.025);
+    }, 10);
 
 }
 

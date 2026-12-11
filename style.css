@@ -96,7 +96,7 @@ button {
 
 .topButton {
     display: inline-flex;
-    margin-top: 15px 10px 0 0;
+    margin-top: 10px 10px 0 0;
     flex-direction: column;
     justify-content: center; 
     align-items: center; 
@@ -109,7 +109,7 @@ button {
     align-items: center; 
 
     width: 100px;
-    margin: 38px auto auto;
+    margin: 32px auto auto;
     text-align: center;
     background-color: rgba(244, 63, 94, 0.6);
     border: 1px solid #FF4500;
